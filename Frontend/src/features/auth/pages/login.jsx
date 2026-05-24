@@ -5,9 +5,9 @@ import { useAuth } from "../hooks/useAuth"
 
 const Login = () => {
 
-    const navigate = useNavigate()
 
     const { loading, handleLogin } = useAuth()
+    const navigate = useNavigate()
 
     const [email, setEmail] = useState("")
     const [password, setPassword] = useState("")
@@ -32,7 +32,7 @@ const Login = () => {
                     <div className="input-group">
                         <label htmlFor="email">Email</label>
                         <input
-                            onChange={(e) => setEmail(e.target.value)}
+                            onChange={(e) => {setEmail(e.target.value)}}
                             type='email'
                             id='email'
                             name='email'
@@ -43,7 +43,7 @@ const Login = () => {
                     <div className="input-group">
                         <label htmlFor="password">Password</label>
                         <input
-                            onChange={(e) => setPassword(e.target.value)}
+                            onChange={(e) => {setPassword(e.target.value)}}
                             type='password'
                             id='password'
                             name='password'

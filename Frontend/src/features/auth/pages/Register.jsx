@@ -33,19 +33,19 @@ const Register = () => {
                     <div className="input-group">
                         <label htmlFor ="username">Username</label>
                         <input 
-                        onChange={(e)=>setUsername(e.target.value)}
+                        onChange={(e)=>{setUsername(e.target.value)}}
                         type='text' id='username' name='username' placeholder='Enter Username' />
                     </div>
                     <div className="input-group">
                         <label htmlFor ="email">Email</label>
                         <input 
-                        onChange={(e)=>setEmail(e.target.value)}
+                        onChange={(e)=>{setEmail(e.target.value)}}
                         type='email' id='email' name='email'placeholder='Enter Email Address' />
                     </div>
                     <div className="input-group">
                         <label htmlFor ="password">Password</label>
                         <input 
-                        onChange={(e)=>setPassword(e.target.value)}
+                        onChange={(e)=>{setPassword(e.target.value)}}
                         type='password' id='password' name='password'placeholder='Enter Password' />
                     </div>
 

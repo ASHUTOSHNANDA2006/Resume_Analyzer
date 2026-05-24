@@ -1,6 +1,7 @@
-import {useAuth} from "../hooks/useAuth"
+import {useAuth} from "../hooks/useAuth";
+import {Navigate} from "react-router";
 import React from 'react'
-import {Navigate} from "react-router"
+
 
 const Protected = ({children}) => {
 
