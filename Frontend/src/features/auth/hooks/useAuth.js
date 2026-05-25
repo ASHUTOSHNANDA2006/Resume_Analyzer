@@ -63,7 +63,7 @@ export const useAuth = () => {
             }
         }
         getAndSetUser()
-    },[interviewId])
+    },[])
 
 
     return {user,loading,handleLogin,handleRegister,handleLogout}
