@@ -54,12 +54,16 @@ export const useAuth = () => {
 
 
         const getAndSetUser = async () => {
-            const data = await getMe()
-            setUser(data.user)
-            setLoading(false)
+
+            try{
+                const data = await getMe()
+                setUser(data.user)
+            }catch(err){}finally{
+                setLoading(false)
+            }
         }
         getAndSetUser()
-    },[])
+    },[interviewId])
 
 
     return {user,loading,handleLogin,handleRegister,handleLogout}

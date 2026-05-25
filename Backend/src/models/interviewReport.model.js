@@ -94,10 +94,23 @@ const interviewReportSchema = new mongoose.Schema({
         min: 0,
         max: 100,
     },
+    atsScore: {
+        type: Number,
+        min: 0,
+        max: 100,
+    },
     technicalQuestions: [technicalQuestionSchema],
     behavioralQuestions: [behavioralQuestionSchema],
     skillGaps: [skillGapSchema],
-    preparationPlan: [preparationPlanSchema] 
+    preparationPlan: [preparationPlanSchema], 
+    user:{
+        type: mongoose.Schema.Types.ObjectId,
+        ref: "users"
+    },
+    title:{
+        type: String,
+        required: [true, "Job title is required"]
+    }
 },{
     timestamps: true
 })

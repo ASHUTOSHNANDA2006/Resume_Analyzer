@@ -1,4 +1,4 @@
-export const resume = `
+const resume = `
 ASHUTOSH NANDA
 
 Phone: +91 7008311601
@@ -52,7 +52,7 @@ CERTIFICATIONS:
 
 
 
-export const jobDescription = `
+const jobDescription = `
 Job Title: Intern Frontend Developer / UI Engineer
 
 Company: Securin Labs
@@ -85,7 +85,7 @@ Nice To Have:
 
 
 
-export const selfDescription = `
+const selfDescription = `
 I am a passionate Computer Science Engineering student who enjoys building modern web applications and solving real-world problems using technology. I have experience in frontend and backend development using React.js, Node.js, and JavaScript. I am highly interested in AI-driven solutions, UI/UX design, and scalable software systems. I enjoy learning new technologies, participating in competitive programming, and collaborating in team environments.
 `
 
