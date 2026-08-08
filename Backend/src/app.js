@@ -6,7 +6,7 @@ const cors = require("cors")
 app.use(express.json())
 app.use(cookieParser())
 app.use(cors({
-    origin: "http://localhost:5173",
+    origin: "https://resume-analyzer-h56xanpu9-ashutoshnanda2006s-projects.vercel.app/",
     credentials: true
 }))
 
