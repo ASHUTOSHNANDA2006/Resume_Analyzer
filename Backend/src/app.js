@@ -1,21 +1,15 @@
-const express = require('express');
-const cookieParser = require("cookie-parser")
-const app = express();
-const cors = require("cors")
+const allowedOrigins = [
+    "http://localhost:5173",
+    "https://resume-analyzer-ashutoshnanda2006s-projects.vercel.app"  // stable URL from Vercel dashboard
+]
 
-app.use(express.json())
-app.use(cookieParser())
 app.use(cors({
-    origin: "https://resume-analyzer-h56xanpu9-ashutoshnanda2006s-projects.vercel.app/",
+    origin: function(origin, callback) {
+        if (!origin || allowedOrigins.includes(origin)) {
+            callback(null, true)
+        } else {
+            callback(new Error("Not allowed by CORS"))
+        }
+    },
     credentials: true
 }))
-
-const authRouter = require("./routes/auth.routes")
-const interviewRouter = require("./routes/interview.routes")
-
-app.use("/api/auth", authRouter)
-app.use("/api/interview", interviewRouter)
-
-
-
-module.exports = app
