@@ -1,0 +1,37 @@
+# Vercel Web Analytics Installation
+
+Successfully installed and configured Vercel Web Analytics for the Resume Analyzer project.
+
+## Changes Made
+
+### 1. Package Installation
+- Installed `@vercel/analytics` package (latest version)
+- Updated `package.json` with the new dependency
+- Updated `package-lock.json` with resolved dependencies
+
+### 2. Analytics Integration
+**Modified: Frontend/src/App.jsx**
+- Added import statement: `import { Analytics } from '@vercel/analytics/react'`
+- Added `<Analytics />` component to the main App component, placed within the `<AuthProvider>` wrapper
+- This ensures analytics tracking across all routes and pages
+
+## Implementation Details
+
+The implementation follows the official Vercel documentation for React/Vite projects:
+- Fetched the latest installation instructions from https://vercel.com/docs/analytics/quickstart
+- Used the React-specific import path: `@vercel/analytics/react`
+- Placed the Analytics component at the root level to track all page views and interactions
+
+## Verification
+
+✅ **Build Success**: The project builds successfully with `npm run build`
+✅ **Dependencies Updated**: Both package.json and package-lock.json are properly updated
+✅ **Code Integration**: Analytics component is properly imported and rendered
+✅ **No New Lint Errors**: No additional linting errors were introduced by this change
+
+## Notes
+
+- The Analytics component is lightweight and won't affect application performance
+- Analytics will automatically start tracking page views when deployed to Vercel
+- No additional configuration is required for basic analytics functionality
+- Pre-existing linting errors in the project were not addressed as they are unrelated to this change
