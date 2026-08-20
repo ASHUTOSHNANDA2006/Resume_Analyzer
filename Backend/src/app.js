@@ -6,12 +6,18 @@ const app = express();              // 3. Initialize app
 
 const allowedOrigins = [
     "http://localhost:5173",
-    "https://resume-analyzer-ashutoshnanda2006s-projects.vercel.app"  // stable URL from Vercel dashboard
+    "https://resume-analyzer-ashutoshnanda2006s-projects.vercel.app",
+    "https://resume-analyzer-gamma-self.vercel.app"
 ];
 
 app.use(cors({
     origin: function(origin, callback) {
-        if (!origin || allowedOrigins.includes(origin)) {
+        if (!origin) {
+            return callback(null, true);
+        }
+        // Allow any local environment or Vercel preview/production deployment
+        const isAllowed = allowedOrigins.includes(origin) || origin.endsWith('.vercel.app');
+        if (isAllowed) {
             callback(null, true);
         } else {
             callback(new Error("Not allowed by CORS"));
