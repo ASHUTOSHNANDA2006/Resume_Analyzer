@@ -19,5 +19,5 @@ app.use(cors({
     credentials: true
 }));
 
-// Your other middleware and routes go below this...
+module.exports = app;
 
